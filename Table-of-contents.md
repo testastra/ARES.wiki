@@ -1,0 +1,7 @@
+- [Table of Contents](#table-of-contents)
+    + [1. What is ARES](1.-What-is-ARES)
+    + [2. How does it work?](2.-How-does-it-work%3F)
+    + [3. RESTAPI](3.-REST-API)
+    + [4. Troubleshooting](4.-troubleshooting)
+    + [5. Reporting issues](5.-Reporting-Issues)
+    + [6. FAQs](6.-FAQs)
